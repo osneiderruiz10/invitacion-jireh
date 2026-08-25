@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8df">
+  <title>Jireh cumple 1 añito 🐝🌻</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="honey-bg"></div>
+
+  <main class="invitation">
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+      <div class="honeycomb honeycomb-left">⬡ ⬡<br> ⬡ ⬡</div>
+      <div class="floating-bee bee-a">🐝</div>
+      <div class="floating-bee bee-b">🐝</div>
+      <div class="sunflower sf-a">🌻</div>
+      <div class="sunflower sf-b">🌻</div>
+
+      <div class="hero-content">
+        <div class="tiny-title">INVITACIÓN DIGITAL</div>
+        <div class="buzz">¡Bzzz, bzzz!</div>
+
+        <div class="photo-frame">
+          <img src="img/Jireh.jpg" alt="Foto de Jireh"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="photo-fallback">
+            <span>📸</span>
+            <b>Foto de Jireh</b>
+            <small>Coloca aquí tu archivo<br><strong>img/Jireh.jpg</strong></small>
+          </div>
+        </div>
+
+        <h1>Jireh</h1>
+        <h2>Ruiz Iguarán</h2>
+        <div class="birthday-ribbon">¡Cumple su primer añito! 🎀</div>
+        <p class="welcome">Una pequeña abeja tiene algo muy especial que celebrar... 💕</p>
+
+        <button class="main-btn" id="abrirBtn">ABRIR INVITACIÓN</button>
+        <div class="scroll-hint">Desliza para comenzar ↓</div>
+      </div>
+    </section>
+
+    <section class="content hidden" id="contenido">
+
+      <!-- CUENTA REGRESIVA -->
+      <section class="card countdown-card">
+        <div class="card-bee">🐝</div>
+        <h2>La fiesta comienza en...</h2>
+        <div class="countdown">
+          <div><strong id="dias">--</strong><span>DÍAS</span></div>
+          <div><strong id="horas">--</strong><span>HORAS</span></div>
+          <div><strong id="minutos">--</strong><span>MINUTOS</span></div>
+          <div><strong id="segundos">--</strong><span>SEGUNDOS</span></div>
+        </div>
+        <div class="event-pill">📅 14 de septiembre de 2026 · 5:30 p. m.</div>
+      </section>
+
+      <!-- MÚSICA -->
+      <section class="card music-card">
+        <div class="card-icon">🎵</div>
+        <h2>Esta canción es para ti ❤️</h2>
+        <p>Reproduce la canción elegida para acompañar esta invitación.</p>
+        <div class="spotify-embed">
+          <iframe
+            src="https://open.spotify.com/embed/track/70ygVDJv1Wou8WGD34K5An?utm_source=generator"
+            width="100%" height="152" frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy" title="Canción de la invitación">
+          </iframe>
+        </div>
+        <small>La canción ya está seleccionada; el invitado solo debe pulsar ▶️ para reproducirla.</small>
+      </section>
+
+      <!-- GALERÍA -->
+      <section class="card">
+        <div class="card-icon">📸</div>
+        <h2>Momentos de nuestra pequeña abeja ❤️</h2>
+        <div class="gallery">
+          <button class="gallery-arrow" id="prevBtn">‹</button>
+          <div class="gallery-photo">
+            <img id="galleryImage" src="img/foto1.jpg" alt="Momento de Jireh"
+                 onerror="this.style.display='none';document.getElementById('galleryFallback').style.display='flex'">
+            <div id="galleryFallback" class="gallery-fallback">
+              <span>📷</span>
+              <b>Agrega tus fotos</b>
+              <small>foto1.jpg · foto2.jpg · foto3.jpg</small>
+            </div>
+          </div>
+          <button class="gallery-arrow" id="nextBtn">›</button>
+        </div>
+        <div class="dots" id="dots"></div>
+      </section>
+
+      <!-- DETALLES -->
+      <section class="card details-card">
+        <div class="card-icon">🎉</div>
+        <h2>¡Te esperamos! ❤️</h2>
+
+        <div class="detail-row">
+          <div class="detail-icon">📅</div>
+          <div><b>¿CUÁNDO?</b><br>Lunes, 14 de septiembre de 2026</div>
+        </div>
+
+        <div class="detail-row">
+          <div class="detail-icon">🕠</div>
+          <div><b>¿HORA?</b><br>5:30 p. m.</div>
+        </div>
+
+        <div class="detail-row">
+          <div class="detail-icon">📍</div>
+          <div><b>¿DÓNDE?</b><br>Calle 22 #1C Bis-22<br>Barrio San Antonio<br>Maicao, La Guajira</div>
+        </div>
+      </section>
+
+      <!-- UBICACIÓN -->
+      <section class="card map-card">
+        <div class="card-icon">📍</div>
+        <h2>¿Cómo llegar? ❤️</h2>
+        <div class="map-placeholder">
+          <span>🗺️</span>
+          <b>Ubicación del evento</b>
+          <small>Calle 22 #1C Bis-22<br>Maicao, La Guajira</small>
+        </div>
+        <button class="main-btn" id="mapBtn">📍 VER EN GOOGLE MAPS</button>
+      </section>
+
+      <!-- RSVP -->
+      <section class="card rsvp-card">
+        <div class="card-icon">💕</div>
+        <h2>¿Nos acompañas a celebrar<br>el primer añito de <span>Jireh?</span></h2>
+        <button class="main-btn wide" id="siBtn">💖 SÍ, ESTARÉ AHÍ</button>
+        <button class="outline-btn wide" id="noBtn">🌼 NO PODRÉ ASISTIR</button>
+
+        <div class="name-box hidden" id="nameBox">
+          <b>¡Qué alegría! 💛</b>
+          <p>Escribe tu nombre o los nombres de quienes asistirán:</p>
+          <input id="nombreInvitado" type="text" placeholder="Escribe aquí...">
+          <button class="confirm-btn" id="confirmBtn">CONFIRMAR ASISTENCIA 💕</button>
+        </div>
+
+        <div class="confirmation hidden" id="confirmacion"></div>
+      </section>
+
+      <!-- GRACIAS -->
+      <section class="thanks">
+        <div class="thanks-bee">🐝</div>
+        <h2>¡Gracias!</h2>
+        <p>Tu confirmación ha sido recibida con éxito. 💛</p>
+        <div class="big-heart">♥</div>
+        <p>¡Nos vemos en la fiesta!</p>
+        <div class="thanks-flowers">🌻 🌻 🌻</div>
+      </section>
+
+    </section>
+  </main>
+
+  <script src="js/funciones.js"></script>
+</body>
+</html>
